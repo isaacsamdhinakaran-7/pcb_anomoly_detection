@@ -1,0 +1,36 @@
+{
+  "dataset": "VisA/pcb1",
+  "seed": 42,
+  "protocol": "VisA 1-class unsupervised anomaly detection (balanced 200-image real test set + dedicated normal val split)",
+  "counts": {
+    "train_full_normal": 804,
+    "val_normal": 100,
+    "test_normal": 100,
+    "test_anomaly": 100,
+    "test_total": 200,
+    "low_data_subsets": {
+      "train_50": 50,
+      "train_100": 100,
+      "train_200": 200
+    }
+  },
+  "leakage_checks": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "anomalies_in_train": 0,
+    "anomalies_in_val": 0,
+    "all_anomalies_in_test": true
+  },
+  "test_defect_label_distribution": {
+    "melt": 46,
+    "missing": 17,
+    "bent": 14,
+    "scratch": 14,
+    "melt,scratch": 5,
+    "bent,melt": 1,
+    "scratch,missing": 1,
+    "melt,missing": 1,
+    "melt,scratch,missing": 1
+  }
+}

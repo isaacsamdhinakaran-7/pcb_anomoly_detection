@@ -1,0 +1,30 @@
+# Experiment B: PCB-Aware Structure-Guided Synthetic-Defect Generation + DRAEM
+experiment_name: draem_structure_guided
+synthetic_mode: structure_guided
+seed: 42
+
+data:
+  visa_root: dataset/VisA
+  train_manifest: manifests/train_100.csv   # Identical normal training split as Experiment A!
+  val_manifest: manifests/val.csv           # Identical validation split
+  test_manifest: manifests/test.csv         # Identical held-out real test split (100 normal + 100 anomaly)
+  img_size: [256, 256]
+  random_flip_180: true                     # CRITICAL: neutralizes VisA pcb1 180-deg normal/anomaly orientation bias!
+  num_workers: 2
+
+model:
+  base_width_recon: 64                      # Matched capacity with Experiment A for fair comparison
+  base_width_disc: 64
+
+training:
+  epochs: 40
+  batch_size: 8
+  learning_rate: 0.0001
+  lr_milestones: [28, 36]
+  lr_gamma: 0.2
+  ssim_weight: 1.0
+  l2_weight: 1.0
+  focal_weight: 1.0
+  focal_gamma: 2.0
+  save_every: 5
+  output_dir: results/models/draem_structure_guided

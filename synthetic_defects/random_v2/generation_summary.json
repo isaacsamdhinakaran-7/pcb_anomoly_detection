@@ -1,0 +1,25 @@
+{
+  "mode": "random_v2",
+  "manifest": "manifests/train_100.csv",
+  "num_samples": 40,
+  "seed": 42,
+  "resolution": [
+    512,
+    384
+  ],
+  "defect_type_counts": {
+    "irregular_poly": 18,
+    "perlin_blob": 12,
+    "random_scratch": 10
+  },
+  "target_region_counts": {
+    "unconstrained": 40
+  },
+  "mean_mask_area_pct": 0.9224,
+  "median_mask_area_pct": 0.9682,
+  "mean_pcb_hit_ratio": 0.395,
+  "pct_samples_mostly_on_pcb_ge_80": 37.5,
+  "pct_samples_zero_pcb_hit": 45.0,
+  "mean_critical_hit_ratio": 0.2567,
+  "empty_masks": 0
+}

@@ -1,0 +1,22 @@
+# Experiment C: PatchCore Normal-Only Baseline (Zero Synthetic Defects)
+experiment_name: patchcore_baseline
+seed: 42
+
+data:
+  visa_root: dataset/VisA
+  train_manifest: manifests/train_100.csv   # Identical normal training split as DRAEM A & B!
+  val_manifest: manifests/val.csv
+  test_manifest: manifests/test.csv         # Identical held-out real test split (100 normal + 100 anomaly)
+  img_size: [256, 256]
+  random_flip_180: false                    # Test augmentation option: true adds 180-deg rotated normal copies to bank
+  augment_bank_with_180: true               # Recommended for VisA pcb1 orientation invariance!
+  num_workers: 2
+
+model:
+  backbone: wide_resnet50_2                 # Alternative: resnet18 (faster, smaller bank)
+  layers: [layer2, layer3]
+  coreset_sampling_ratio: 0.10              # 10% greedy coreset subsampling (standard PatchCore)
+  num_neighbors: 9
+  gaussian_sigma: 4.0
+
+output_dir: results/models/patchcore_baseline

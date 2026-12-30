@@ -1,0 +1,35 @@
+{
+  "mode": "structure_guided",
+  "manifest": "manifests/train_100.csv",
+  "num_samples": 40,
+  "seed": 42,
+  "resolution": [
+    512,
+    384
+  ],
+  "defect_type_counts": {
+    "solder_melt_bridge": 13,
+    "pin_bend": 7,
+    "surface_scratch": 5,
+    "pin_oxidation": 4,
+    "surface_patch": 4,
+    "transducer_occlusion": 3,
+    "transducer_missing_cap": 2,
+    "crystal_damaged": 2
+  },
+  "target_region_counts": {
+    "pads": 13,
+    "pins": 11,
+    "surface": 7,
+    "transducers": 5,
+    "crystal": 2,
+    "board": 2
+  },
+  "mean_mask_area_pct": 0.6139,
+  "median_mask_area_pct": 0.277,
+  "mean_pcb_hit_ratio": 0.9363,
+  "pct_samples_mostly_on_pcb_ge_80": 82.5,
+  "pct_samples_zero_pcb_hit": 0.0,
+  "mean_critical_hit_ratio": 0.6681,
+  "empty_masks": 0
+}
