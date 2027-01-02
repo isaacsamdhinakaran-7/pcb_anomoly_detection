@@ -1,0 +1,22 @@
+experiment_name: patchcore_baseline
+seed: 42
+data:
+  visa_root: dataset/Visa_20220922
+  train_manifest: manifests/train_50.csv
+  val_manifest: manifests/val.csv
+  test_manifest: manifests/test.csv
+  img_size:
+  - 256
+  - 256
+  random_flip_180: false
+  augment_bank_with_180: true
+  num_workers: 2
+model:
+  backbone: wide_resnet50_2
+  layers:
+  - layer2
+  - layer3
+  coreset_sampling_ratio: 0.1
+  num_neighbors: 9
+  gaussian_sigma: 4.0
+output_dir: results/models/patchcore_train_50

@@ -1,0 +1,35 @@
+experiment_name: draem_structure_guided_v2_fp32
+synthetic_mode: structure_guided
+seed: 42
+data:
+  visa_root: dataset/Visa_20220922
+  train_manifest: manifests/train_100.csv
+  val_manifest: manifests/val.csv
+  test_manifest: manifests/test.csv
+  img_size:
+  - 256
+  - 256
+  random_flip_180: true
+  num_workers: 0
+model:
+  base_width_recon: 64
+  base_width_disc: 64
+training:
+  epochs: 40
+  use_amp: false
+  batch_size: 4
+  grad_accum_steps: 2
+  grad_clip_norm: null
+  bn_recal_passes: 2
+  learning_rate: 0.0001
+  lr_milestones:
+  - 28
+  - 36
+  lr_gamma: 0.2
+  ssim_weight: 1.0
+  l2_weight: 1.0
+  focal_weight: 1.0
+  focal_alpha: 0.25
+  focal_gamma: 2.0
+  save_every: 5
+  output_dir: results/models/draem_structure_guided_v2_fp32_train_100

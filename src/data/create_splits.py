@@ -135,7 +135,7 @@ def create_splits(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Create leakage-free VisA pcb1 manifests.")
-    parser.add_argument("--visa-root", type=Path, default=Path("dataset/VisA"))
+    parser.add_argument("--visa-root", type=Path, default=Path("dataset/Visa_20220922"))
     parser.add_argument("--out-dir", type=Path, default=Path("manifests"))
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--test-normal", type=int, default=100)

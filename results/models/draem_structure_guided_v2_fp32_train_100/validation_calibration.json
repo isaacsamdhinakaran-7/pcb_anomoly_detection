@@ -1,0 +1,21 @@
+{
+  "image_threshold": 0.418477,
+  "pixel_threshold": 0.208187,
+  "score_min": 0.199042,
+  "score_mean": 0.285431,
+  "score_std": 0.089271,
+  "score_p50": 0.269788,
+  "score_p95": 0.418477,
+  "score_p99": 0.666812,
+  "score_max": 0.754406,
+  "img_fp_rate_ge": 0.05,
+  "img_fp_rate_gt": 0.05,
+  "img_eq_thr_count": 0,
+  "px_fp_rate_ge": 0.005,
+  "method": "normal_only_validation_quantile(img_q=0.95,px_q=0.995)",
+  "selected_checkpoint": "epoch_040.pt",
+  "selected_epoch": 40,
+  "selected_variant": "bn_recal",
+  "mean_inference_ms_per_image": 40.48,
+  "held_out_test_touched": false
+}

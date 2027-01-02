@@ -4,7 +4,7 @@ synthetic_mode: random_v2
 seed: 42
 
 data:
-  visa_root: dataset/VisA
+  visa_root: dataset/Visa_20220922
   train_manifest: manifests/train_100.csv   # Switch to manifests/train_full.csv (804) or train_50.csv / train_200.csv
   val_manifest: manifests/val.csv
   test_manifest: manifests/test.csv

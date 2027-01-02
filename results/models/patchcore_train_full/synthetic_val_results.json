@@ -1,0 +1,35 @@
+{
+  "benchmark": "visa_pcb1_synthetic_val_v1",
+  "model_type": "patchcore",
+  "fit_implementation": "streaming_two_pass_gpu_projected_option_a",
+  "distance_mode": "sqnorm_gemm",
+  "train_manifest": "manifests/train_full.csv",
+  "macro_image_auroc": 0.9369,
+  "macro_pixel_auroc": 0.9903,
+  "macro_pixel_ap": 0.6683,
+  "macro_image_recall": 0.825,
+  "macro_pixel_recall": 0.9451,
+  "random_v2": {
+    "image_auroc": 0.9464,
+    "pixel_auroc": 0.9835,
+    "pixel_ap": 0.5439,
+    "image_recall_at_clean_thr": 0.9,
+    "pixel_recall_at_clean_thr": 0.9197,
+    "syn_score_mean": 2.5264,
+    "syn_score_median": 2.6518
+  },
+  "structure_guided": {
+    "image_auroc": 0.9275,
+    "pixel_auroc": 0.9971,
+    "pixel_ap": 0.7928,
+    "image_recall_at_clean_thr": 0.75,
+    "pixel_recall_at_clean_thr": 0.9706,
+    "syn_score_mean": 2.0177,
+    "syn_score_median": 1.7562
+  },
+  "clean_check_score_mean": 1.36551,
+  "nan_inf_count": 0,
+  "mean_inference_ms_per_image": 368.95,
+  "total_experiment_seconds": 1498.4,
+  "held_out_test_touched": false
+}

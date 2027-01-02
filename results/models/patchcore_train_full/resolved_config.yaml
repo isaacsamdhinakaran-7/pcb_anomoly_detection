@@ -1,0 +1,30 @@
+experiment_name: patchcore_baseline
+seed: 42
+data:
+  visa_root: dataset/Visa_20220922
+  train_manifest: manifests/train_full.csv
+  val_manifest: manifests/val.csv
+  test_manifest: manifests/test.csv
+  img_size:
+  - 256
+  - 256
+  random_flip_180: false
+  augment_bank_with_180: true
+  num_workers: 2
+model:
+  backbone: wide_resnet50_2
+  layers:
+  - layer2
+  - layer3
+  coreset_sampling_ratio: 0.1
+  num_neighbors: 9
+  gaussian_sigma: 4.0
+output_dir: results/models/patchcore_train_full
+streaming_option_a:
+  helper: src/models/patchcore_streaming.py
+  helper_sha256: f7dc832213286781d2b32067617d06fff73bf9a77376145cb850bc100c4c776d
+  runner: src/training/run_patchcore_streaming.py
+  runner_sha256: 0453d4ea8d65baf7355162fe9fab7205691b42862bd0eb3caeee1830eb1c97bb
+  distance_mode: sqnorm_gemm
+  proj_dim: 128
+  coreset_device: cuda:0

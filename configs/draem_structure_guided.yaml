@@ -4,7 +4,7 @@ synthetic_mode: structure_guided
 seed: 42
 
 data:
-  visa_root: dataset/VisA
+  visa_root: dataset/Visa_20220922
   train_manifest: manifests/train_100.csv   # Identical normal training split as Experiment A!
   val_manifest: manifests/val.csv           # Identical validation split
   test_manifest: manifests/test.csv         # Identical held-out real test split (100 normal + 100 anomaly)

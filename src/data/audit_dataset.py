@@ -340,7 +340,7 @@ def run_audit(visa_root: Path, out_dir: Path, check_hashes: bool = True) -> dict
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Audit VisA pcb1 dataset integrity and statistics.")
-    parser.add_argument("--visa-root", type=Path, default=Path("dataset/VisA"))
+    parser.add_argument("--visa-root", type=Path, default=Path("dataset/Visa_20220922"))
     parser.add_argument("--out-dir", type=Path, default=Path("results/audit"))
     parser.add_argument("--skip-hashes", action="store_true")
     args = parser.parse_args()

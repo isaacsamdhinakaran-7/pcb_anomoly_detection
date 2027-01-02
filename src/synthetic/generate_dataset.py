@@ -186,7 +186,7 @@ def generate_batch(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate reproducible synthetic PCB defect datasets.")
-    parser.add_argument("--visa-root", type=Path, default=Path("dataset/VisA"))
+    parser.add_argument("--visa-root", type=Path, default=Path("dataset/Visa_20220922"))
     parser.add_argument("--manifest", type=Path, default=Path("manifests/train_100.csv"))
     parser.add_argument("--out-root", type=Path, default=Path("synthetic_defects"))
     parser.add_argument("--mode", choices=["random_v2", "structure_guided", "both"], default="both")

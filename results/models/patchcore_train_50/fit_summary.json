@@ -1,0 +1,39 @@
+{
+  "model_type": "patchcore",
+  "experiment_name": "patchcore_baseline",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "train_manifest": "manifests/train_50.csv",
+  "val_manifest": "manifests/val.csv",
+  "device": "cuda",
+  "train_images": 50,
+  "augment_bank_with_180": true,
+  "effective_views": 100,
+  "coreset_sampling_ratio": 0.1,
+  "coreset_device": "cuda:0",
+  "reduction_pct": 90.0,
+  "feature_extraction_seconds": 4.92,
+  "coreset_seconds": 44.26,
+  "fit_seconds": 49.18,
+  "bank_size_mb": 60.0,
+  "bank_nan_inf_count": 0,
+  "bank_dtype": "torch.float32",
+  "peak_allocated_mb": 1060.8,
+  "peak_reserved_mb": 1432.0,
+  "peak_nvidia_smi_mib": 519.0,
+  "max_gpu_temp_c": 56.0,
+  "peak_ram_used_gb": 12.72,
+  "held_out_test_touched": false,
+  "output_dir": "results\\models\\patchcore_train_50",
+  "bank_path": "results\\models\\patchcore_train_50\\memory_bank.pt",
+  "full_bank_patches": 102400,
+  "coreset_patches": 10240,
+  "embedding_dim": 1536,
+  "feature_map_size": [
+    32,
+    32
+  ]
+}
